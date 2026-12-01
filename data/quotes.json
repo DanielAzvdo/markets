@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T21:20:23Z",
+  "generated_at": "2026-12-01T21:25:23Z",
   "categories": [
     {
       "name": "Indices",
@@ -31,24 +31,24 @@
         {
           "symbol": "^BVSP",
           "label": "Ibovespa",
-          "price": 174679.66,
-          "change_pct": -2.0568439231166016,
+          "price": 174616.4,
+          "change_pct": -2.0923139031556315,
           "high": 178968.67,
-          "low": 174637.69
+          "low": 174616.4
         },
         {
           "symbol": "IFIX.SA",
           "label": "IFIX",
-          "price": 3622.18,
-          "change_pct": -1.8671940613909155,
+          "price": 3615.97,
+          "change_pct": -2.0354365907182173,
           "high": 3695.67,
-          "low": 3616.73
+          "low": 3615.97
         },
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 19.19,
-          "change_pct": -12.613839708359775,
+          "price": 19.24,
+          "change_pct": -12.386152995770836,
           "high": 21.41,
           "low": 19.1
         }
@@ -60,8 +60,8 @@
         {
           "symbol": "CL=F",
           "label": "WTI | Petróleo",
-          "price": 86.24,
-          "change_pct": 4.6601922366652895,
+          "price": 86.25,
+          "change_pct": 4.67232815877066,
           "high": 87.09,
           "low": 82.29
         },
@@ -76,9 +76,9 @@
         {
           "symbol": "NG=F",
           "label": "Nat Gas | Gás Natural",
-          "price": 3.522,
-          "change_pct": 4.108782359702672,
-          "high": 3.591,
+          "price": 3.517,
+          "change_pct": 3.9609845426105363,
+          "high": 3.59,
           "low": 3.391
         }
       ]
@@ -89,24 +89,24 @@
         {
           "symbol": "GC=F",
           "label": "Gold | Ouro",
-          "price": 3632.7,
-          "change_pct": -0.9029420150372505,
-          "high": 3704.0,
+          "price": 3631.5,
+          "change_pct": -0.9356770246945127,
+          "high": 3704.2,
           "low": 3613.1
         },
         {
           "symbol": "SI=F",
           "label": "Silver | Prata",
-          "price": 43.39,
-          "change_pct": 1.0997733829089342,
+          "price": 43.365,
+          "change_pct": 1.04152276445831,
           "high": 44.68,
           "low": 42.77
         },
         {
           "symbol": "PL=F",
           "label": "Platinum | Platina",
-          "price": 1291.8,
-          "change_pct": -0.6384105639411968,
+          "price": 1291.7,
+          "change_pct": -0.646102280107474,
           "high": 1325.0,
           "low": 1278.3
         },
@@ -182,7 +182,7 @@
           "price": 18.27,
           "change_pct": -2.1948624115502846,
           "high": 18.85,
-          "low": 18.26
+          "low": 18.29
         }
       ]
     },
@@ -192,17 +192,17 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 104.761,
-          "change_pct": 0.35539861339279544,
-          "high": 104.763,
+          "price": 104.767,
+          "change_pct": 0.3611462904069551,
+          "high": 104.768,
           "low": 103.938
         },
         {
           "symbol": "BRL=X",
           "label": "USD/BRL",
-          "price": 5.5941,
-          "change_pct": 0.6567579260363602,
-          "high": 5.5952,
+          "price": 5.5937,
+          "change_pct": 0.6495605746893321,
+          "high": 5.5957,
           "low": 5.537
         },
         {
@@ -232,16 +232,16 @@
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 60233.09,
-          "change_pct": 1.1714489130037486,
+          "price": 60244.67,
+          "change_pct": 1.1908994405860585,
           "high": 61414.047,
           "low": 59228.426
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1677.59,
-          "change_pct": 0.8728060166587993,
+          "price": 1677.61,
+          "change_pct": 0.874008608543784,
           "high": 1718.0024,
           "low": 1653.0588
         }
