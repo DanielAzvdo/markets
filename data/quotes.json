@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:40:28Z",
+  "generated_at": "2026-12-03T15:45:24Z",
   "categories": [
     {
       "name": "Indices",
@@ -7,48 +7,48 @@
         {
           "symbol": "^GSPC",
           "label": "S&P 500",
-          "price": 7372.65,
-          "change_pct": -0.3865526482110226,
+          "price": 7371.29,
+          "change_pct": -0.4049278984125649,
           "high": 7386.79,
           "low": 7345.47
         },
         {
           "symbol": "^DJI",
           "label": "Dow Jones",
-          "price": 50980.32,
-          "change_pct": -0.5404112247991413,
+          "price": 50937.33,
+          "change_pct": -0.6242821718909932,
           "high": 51052.04,
           "low": 50736.04
         },
         {
           "symbol": "^IXIC",
           "label": "Nasdaq",
-          "price": 24642.633,
-          "change_pct": -0.18784376556717824,
+          "price": 24680.504,
+          "change_pct": -0.034451627285764744,
           "high": 24716.479,
           "low": 24506.615
         },
         {
           "symbol": "^BVSP",
           "label": "Ibovespa",
-          "price": 171698.56,
-          "change_pct": -0.5366777697320796,
+          "price": 171630.66,
+          "change_pct": -0.5760115858073839,
           "high": 173116.72,
           "low": 171199.45
         },
         {
           "symbol": "IFIX.SA",
           "label": "IFIX",
-          "price": 3600.95,
-          "change_pct": -0.4638267642969542,
+          "price": 3601.81,
+          "change_pct": -0.4400549515856648,
           "high": 3623.14,
           "low": 3600.65
         },
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 19.67,
-          "change_pct": 7.018503254271074,
+          "price": 19.35,
+          "change_pct": 5.277480323850801,
           "high": 21.87,
           "low": 18.61
         }
@@ -60,24 +60,24 @@
         {
           "symbol": "CL=F",
           "label": "WTI | Petróleo",
-          "price": 85.02,
-          "change_pct": -2.264625718067778,
+          "price": 84.9,
+          "change_pct": -2.4025726119025332,
           "high": 87.54,
           "low": 84.54
         },
         {
           "symbol": "BZ=F",
           "label": "Brent | Petróleo",
-          "price": 90.7,
-          "change_pct": -4.856815002752278,
+          "price": 90.56,
+          "change_pct": -5.003673281689595,
           "high": 93.02,
           "low": 90.18
         },
         {
           "symbol": "NG=F",
           "label": "Nat Gas | Gás Natural",
-          "price": 3.543,
-          "change_pct": -0.2533796638620223,
+          "price": 3.55,
+          "change_pct": -0.056307594329723924,
           "high": 3.569,
           "low": 3.451
         }
@@ -89,32 +89,32 @@
         {
           "symbol": "GC=F",
           "label": "Gold | Ouro",
-          "price": 3782.0,
-          "change_pct": 2.7857045794265525,
+          "price": 3788.5,
+          "change_pct": 2.962359016170675,
           "high": 3803.5,
           "low": 3662.9
         },
         {
           "symbol": "SI=F",
           "label": "Silver | Prata",
-          "price": 46.49,
-          "change_pct": 5.093022838686004,
+          "price": 46.62,
+          "change_pct": 5.386894487836976,
           "high": 46.81,
           "low": 44.32
         },
         {
           "symbol": "PL=F",
           "label": "Platinum | Platina",
-          "price": 1352.8,
-          "change_pct": 2.2911153119092593,
+          "price": 1352.6,
+          "change_pct": 2.2759924385633203,
           "high": 1366.2,
           "low": 1300.9
         },
         {
           "symbol": "HG=F",
           "label": "Copper | Cobre",
-          "price": 5.669,
-          "change_pct": 1.4313789892878366,
+          "price": 5.6795,
+          "change_pct": 1.6192480101711604,
           "high": 5.729,
           "low": 5.6155
         }
@@ -134,8 +134,8 @@
         {
           "symbol": "ZW=F",
           "label": "Wheat | Trigo",
-          "price": 590.75,
-          "change_pct": 4.650132860938884,
+          "price": 592.25,
+          "change_pct": 4.91585473870682,
           "high": 597.25,
           "low": 586.25
         },
@@ -155,16 +155,16 @@
         {
           "symbol": "KC=F",
           "label": "Coffee | Café",
-          "price": 274.1,
-          "change_pct": 1.3870885192614142,
-          "high": 274.4,
+          "price": 274.25,
+          "change_pct": 1.442572150337251,
+          "high": 274.75,
           "low": 264.55
         },
         {
           "symbol": "OJ=F",
           "label": "Orange Juice | Suco de Laranja",
-          "price": 129.4,
-          "change_pct": -4.431310315325027,
+          "price": 130.45,
+          "change_pct": -3.655830221284014,
           "high": 135.9,
           "low": 129.0
         },
@@ -179,8 +179,8 @@
         {
           "symbol": "SB=F",
           "label": "Sugar | Açúcar",
-          "price": 18.24,
-          "change_pct": 0.66224699342606,
+          "price": 18.23,
+          "change_pct": 0.6070593580130083,
           "high": 18.37,
           "low": 17.94
         }
@@ -192,24 +192,24 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 105.005,
-          "change_pct": 0.1573861769105536,
+          "price": 105.011,
+          "change_pct": 0.1631091835965351,
           "high": 105.101,
           "low": 104.824
         },
         {
           "symbol": "BRL=X",
           "label": "USD/BRL",
-          "price": 5.5915,
-          "change_pct": 0.014306803127931422,
+          "price": 5.5969,
+          "change_pct": 0.11089577866881951,
           "high": 5.6273,
           "low": 5.5675
         },
         {
           "symbol": "EURUSD=X",
           "label": "EUR/USD",
-          "price": 1.0824,
-          "change_pct": -0.3174608316007468,
+          "price": 1.0823,
+          "change_pct": -0.32667023100654763,
           "high": 1.0847,
           "low": 1.0811
         },
@@ -224,24 +224,24 @@
         {
           "symbol": "JPY=X",
           "label": "USD/JPY",
-          "price": 160.622,
-          "change_pct": -0.05476119108367852,
+          "price": 160.669,
+          "change_pct": -0.02551596798834432,
           "high": 161.045,
           "low": 160.18
         },
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 54046.3,
-          "change_pct": -8.190685648225374,
+          "price": 54222.7,
+          "change_pct": -7.891032146474977,
           "high": 59537.613,
           "low": 50902.664
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1597.48,
-          "change_pct": -2.8897194369772445,
+          "price": 1598.5,
+          "change_pct": -2.8277139745149404,
           "high": 1667.4685,
           "low": 1487.3854
         }
