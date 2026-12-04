@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:15:23Z",
+  "generated_at": "2026-12-04T05:20:23Z",
   "categories": [
     {
       "name": "Indices",
@@ -49,8 +49,8 @@
           "label": "VIX",
           "price": 18.46,
           "change_pct": 0.43526029861941834,
-          "high": 21.87,
-          "low": 18.06
+          "high": null,
+          "low": null
         }
       ]
     },
@@ -60,24 +60,24 @@
         {
           "symbol": "CL=F",
           "label": "WTI | Petróleo",
-          "price": 83.58,
-          "change_pct": -0.9246095361642904,
+          "price": 83.47,
+          "change_pct": -1.0550030866670648,
           "high": 84.58,
-          "low": 83.51
+          "low": 83.45
         },
         {
           "symbol": "BZ=F",
           "label": "Brent | Petróleo",
-          "price": 89.34,
-          "change_pct": -3.8734692778557407,
+          "price": 89.27,
+          "change_pct": -3.9487866849583915,
           "high": 90.45,
-          "low": 89.34
+          "low": 89.27
         },
         {
           "symbol": "NG=F",
           "label": "Nat Gas | Gás Natural",
-          "price": 3.686,
-          "change_pct": 0.7379087373536812,
+          "price": 3.685,
+          "change_pct": 0.7105788652057314,
           "high": 3.726,
           "low": 3.673
         }
@@ -89,34 +89,34 @@
         {
           "symbol": "GC=F",
           "label": "Gold | Ouro",
-          "price": 3693.2,
-          "change_pct": -2.0605135208032674,
+          "price": 3693.4,
+          "change_pct": -2.0552097470309656,
           "high": 3778.7,
           "low": 3691.6
         },
         {
           "symbol": "SI=F",
           "label": "Silver | Prata",
-          "price": 44.32,
-          "change_pct": -3.496927086253475,
+          "price": 44.295,
+          "change_pct": -3.5513624838808107,
           "high": 46.285,
           "low": 44.265
         },
         {
           "symbol": "PL=F",
           "label": "Platinum | Platina",
-          "price": 1304.9,
-          "change_pct": -3.683203943732321,
+          "price": 1304.4,
+          "change_pct": -3.7201097587588627,
           "high": 1352.3,
           "low": 1303.6
         },
         {
           "symbol": "HG=F",
           "label": "Copper | Cobre",
-          "price": 5.573,
-          "change_pct": -0.8009973348724233,
+          "price": 5.569,
+          "change_pct": -0.872197049686806,
           "high": 5.7005,
-          "low": 5.571
+          "low": 5.569
         }
       ]
     },
@@ -134,8 +134,8 @@
         {
           "symbol": "ZW=F",
           "label": "Wheat | Trigo",
-          "price": 589.0,
-          "change_pct": 4.897595725734639,
+          "price": 589.25,
+          "change_pct": 4.942119323241318,
           "high": 591.0,
           "low": 587.25
         },
@@ -192,8 +192,8 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 105.083,
-          "change_pct": 0.04093591403072655,
+          "price": 105.086,
+          "change_pct": 0.04379196884208618,
           "high": 105.163,
           "low": 105.041
         },
@@ -224,26 +224,26 @@
         {
           "symbol": "JPY=X",
           "label": "USD/JPY",
-          "price": 160.788,
-          "change_pct": 0.13077573919290963,
+          "price": 160.79,
+          "change_pct": 0.13202123979915198,
           "high": 161.132,
           "low": 160.748
         },
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 51416.03,
-          "change_pct": -12.658767371859417,
+          "price": 51542.07,
+          "change_pct": -12.444661207683557,
           "high": 53490.883,
-          "low": 51346.965
+          "low": 51511.223
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1569.88,
-          "change_pct": -4.567514303604319,
+          "price": 1573.18,
+          "change_pct": -4.36690839563804,
           "high": 1621.7542,
-          "low": 1569.139
+          "low": 1570.9998
         }
       ]
     }
