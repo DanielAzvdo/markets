@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:40:23Z",
+  "generated_at": "2026-12-10T11:47:25Z",
   "categories": [
     {
       "name": "Indices",
@@ -7,50 +7,32 @@
         {
           "symbol": "^GSPC",
           "label": "S&P 500",
-          "price": 7258.07,
-          "change_pct": 0.013640773759457723,
-          "high": 7287.51,
-          "low": 7157.31
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^DJI",
           "label": "Dow Jones",
-          "price": 50735.17,
-          "change_pct": -0.007155827875505217,
-          "high": 50979.72,
-          "low": 50151.32
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^IXIC",
           "label": "Nasdaq",
-          "price": 24063.383,
-          "change_pct": 0.15513799766010442,
-          "high": 24159.428,
-          "low": 23674.977
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^BVSP",
           "label": "Ibovespa",
-          "price": 168112.33,
-          "change_pct": 0.2303339971143336,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "IFIX.SA",
           "label": "IFIX",
-          "price": 3544.28,
-          "change_pct": -0.7062633597516615,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 21.06,
-          "change_pct": 1.591898046554759,
-          "high": 22.16,
-          "low": 20.97
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -60,26 +42,17 @@
         {
           "symbol": "CL=F",
           "label": "WTI | Petróleo",
-          "price": 82.18,
-          "change_pct": 0.2072891834427062,
-          "high": 82.64,
-          "low": 81.21
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "BZ=F",
           "label": "Brent | Petróleo",
-          "price": 89.96,
-          "change_pct": 0.28985848450789875,
-          "high": 90.48,
-          "low": 88.93
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "NG=F",
           "label": "Nat Gas | Gás Natural",
-          "price": 3.656,
-          "change_pct": 0.2192981932146032,
-          "high": 3.7,
-          "low": 3.596
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -89,34 +62,25 @@
         {
           "symbol": "GC=F",
           "label": "Gold | Ouro",
-          "price": 3805.1,
-          "change_pct": 0.08679970354811513,
-          "high": 3867.1,
-          "low": 3777.1
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "SI=F",
           "label": "Silver | Prata",
-          "price": 45.775,
-          "change_pct": 0.6774164832814672,
+          "price": 45.865,
+          "change_pct": 0.8753622502611653,
           "high": 47.265,
           "low": 44.975
         },
         {
           "symbol": "PL=F",
           "label": "Platinum | Platina",
-          "price": 1341.8,
-          "change_pct": -1.0179976272109859,
-          "high": 1376.0,
-          "low": 1326.3
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "HG=F",
           "label": "Copper | Cobre",
-          "price": 5.629,
-          "change_pct": 0.9052649970142571,
-          "high": 5.69,
-          "low": 5.5285
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -126,26 +90,17 @@
         {
           "symbol": "ZC=F",
           "label": "Corn | Milho",
-          "price": 454.0,
-          "change_pct": 3.3579965850882187,
-          "high": 457.75,
-          "low": 452.5
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "ZW=F",
           "label": "Wheat | Trigo",
-          "price": 574.25,
-          "change_pct": 6.441149212233549,
-          "high": 575.75,
-          "low": 567.75
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "ZS=F",
           "label": "Soybean | Soja",
-          "price": 1273.25,
-          "change_pct": 0.29539188656951554,
-          "high": 1277.75,
-          "low": 1268.5
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -155,34 +110,22 @@
         {
           "symbol": "KC=F",
           "label": "Coffee | Café",
-          "price": 275.4,
-          "change_pct": -1.2017937219731023,
-          "high": 276.95,
-          "low": 269.35
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "OJ=F",
           "label": "Orange Juice | Suco de Laranja",
-          "price": 133.35,
-          "change_pct": 2.734974472093517,
-          "high": 137.5,
-          "low": 128.85
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "CT=F",
           "label": "Cotton | Algodão",
-          "price": 91.4,
-          "change_pct": 0.24128064716812275,
-          "high": 91.59,
-          "low": 90.85
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "SB=F",
           "label": "Sugar | Açúcar",
-          "price": 17.67,
-          "change_pct": -0.16949582851017442,
-          "high": 17.74,
-          "low": 17.5
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -192,58 +135,37 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 104.816,
-          "change_pct": 0.15862252431983623,
-          "high": 104.958,
-          "low": 104.563
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "BRL=X",
           "label": "USD/BRL",
-          "price": 5.6842,
-          "change_pct": -0.46404179754423586,
-          "high": 5.6978,
-          "low": 5.6774
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "EURUSD=X",
           "label": "EUR/USD",
-          "price": 1.0872,
-          "change_pct": 0.05501452099158243,
-          "high": 1.09,
-          "low": 1.0848
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "GBP=X",
           "label": "USD/GBP",
-          "price": 0.7676,
-          "change_pct": -0.0859086942435259,
-          "high": 0.7688,
-          "low": 0.766
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "JPY=X",
           "label": "USD/JPY",
-          "price": 161.1,
-          "change_pct": 0.22770943575020508,
-          "high": 161.227,
-          "low": 160.73
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 48165.34,
-          "change_pct": -4.472001470766774,
-          "high": 50426.25,
-          "low": 47498.36
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1471.16,
-          "change_pct": -2.5468332624170884,
-          "high": 1509.8024,
-          "low": 1451.9269
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     }
