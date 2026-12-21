@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:55:26Z",
+  "generated_at": "2026-12-21T20:01:37Z",
   "categories": [
     {
       "name": "Indices",
@@ -7,48 +7,48 @@
         {
           "symbol": "^GSPC",
           "label": "S&P 500",
-          "price": 7336.36,
-          "change_pct": 0.47977452738303605,
+          "price": 7336.78,
+          "change_pct": 0.4855269039432795,
           "high": 7366.67,
           "low": 7316.62
         },
         {
           "symbol": "^DJI",
           "label": "Dow Jones",
-          "price": 49754.93,
-          "change_pct": 0.36369630540445513,
+          "price": 49766.62,
+          "change_pct": 0.3872769156034929,
           "high": 49931.82,
           "low": 49654.39
         },
         {
           "symbol": "^IXIC",
           "label": "Nasdaq",
-          "price": 24945.385,
-          "change_pct": 0.22984932292468765,
+          "price": 24948.965,
+          "change_pct": 0.2442336613735128,
           "high": 25174.377,
           "low": 24881.688
         },
         {
           "symbol": "^BVSP",
           "label": "Ibovespa",
-          "price": 167629.55,
-          "change_pct": 1.556121676228781,
-          "high": 167689.05,
+          "price": 167680.1,
+          "change_pct": 1.5867467178800598,
+          "high": 167770.67,
           "low": 165210.66
         },
         {
           "symbol": "IFIX.SA",
           "label": "IFIX",
-          "price": 3535.31,
-          "change_pct": 1.918259210036986,
-          "high": 3535.55,
+          "price": 3537.0,
+          "change_pct": 1.9669796498470646,
+          "high": 3537.54,
           "low": 3469.14
         },
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 17.12,
-          "change_pct": -1.552612990942117,
+          "price": 17.1,
+          "change_pct": -1.6676216206255934,
           "high": 17.94,
           "low": 17.05
         }
@@ -60,24 +60,24 @@
         {
           "symbol": "CL=F",
           "label": "WTI | Petróleo",
-          "price": 81.49,
-          "change_pct": 0.2953846153846091,
+          "price": 81.57,
+          "change_pct": 0.3938461538461454,
           "high": 81.97,
           "low": 80.19
         },
         {
           "symbol": "BZ=F",
           "label": "Brent | Petróleo",
-          "price": 88.48,
-          "change_pct": -1.710727283375229,
+          "price": 88.58,
+          "change_pct": -1.5996408539938782,
           "high": 88.85,
           "low": 87.22
         },
         {
           "symbol": "NG=F",
           "label": "Nat Gas | Gás Natural",
-          "price": 3.487,
-          "change_pct": -2.3522849859726263,
+          "price": 3.483,
+          "change_pct": -2.4642984244745216,
           "high": 3.56,
           "low": 3.44
         }
@@ -89,32 +89,32 @@
         {
           "symbol": "GC=F",
           "label": "Gold | Ouro",
-          "price": 3634.3,
-          "change_pct": -1.1854564697632386,
+          "price": 3636.3,
+          "change_pct": -1.1310776108191576,
           "high": 3708.0,
-          "low": 3629.4
+          "low": 3630.1
         },
         {
           "symbol": "SI=F",
           "label": "Silver | Prata",
-          "price": 42.275,
-          "change_pct": -1.1018537416134653,
+          "price": 42.285,
+          "change_pct": -1.0784597389503388,
           "high": 43.84,
           "low": 42.1
         },
         {
           "symbol": "PL=F",
           "label": "Platinum | Platina",
-          "price": 1318.1,
-          "change_pct": -0.22708164721652002,
+          "price": 1318.4,
+          "change_pct": -0.20437329769383344,
           "high": 1344.6,
           "low": 1309.4
         },
         {
           "symbol": "HG=F",
           "label": "Copper | Cobre",
-          "price": 5.489,
-          "change_pct": 1.9691641282742451,
+          "price": 5.49,
+          "change_pct": 1.9877411303016284,
           "high": 5.546,
           "low": 5.462
         }
@@ -155,34 +155,22 @@
         {
           "symbol": "KC=F",
           "label": "Coffee | Café",
-          "price": 287.8,
-          "change_pct": -2.208626592788473,
-          "high": 289.45,
-          "low": 281.35
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "OJ=F",
           "label": "Orange Juice | Suco de Laranja",
-          "price": 132.0,
-          "change_pct": 0.5714285714285714,
-          "high": 133.8,
-          "low": 129.3
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "CT=F",
           "label": "Cotton | Algodão",
-          "price": 89.43,
-          "change_pct": -2.602918430372129,
-          "high": 92.4,
-          "low": 89.43
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "SB=F",
           "label": "Sugar | Açúcar",
-          "price": 17.55,
-          "change_pct": -1.1267605633802777,
-          "high": 17.84,
-          "low": 17.53
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -192,58 +180,37 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 106.183,
-          "change_pct": -0.10066884429926241,
-          "high": 106.426,
-          "low": 106.049
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "BRL=X",
           "label": "USD/BRL",
-          "price": 5.6536,
-          "change_pct": -0.18008692314576558,
-          "high": 5.6916,
-          "low": 5.651
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "EURUSD=X",
           "label": "EUR/USD",
-          "price": 1.0703,
-          "change_pct": -0.2576770639454056,
-          "high": 1.0722,
-          "low": 1.0669
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "GBP=X",
           "label": "USD/GBP",
-          "price": 0.7825,
-          "change_pct": 0.0997821973704292,
-          "high": 0.7837,
-          "low": 0.7811
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "JPY=X",
           "label": "USD/JPY",
-          "price": 161.64,
-          "change_pct": 0.08916493335758838,
-          "high": 161.934,
-          "low": 161.41
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 44806.24,
-          "change_pct": -3.4479955420950517,
-          "high": 46405.54,
-          "low": 44660.273
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1477.85,
-          "change_pct": -4.045525986033103,
-          "high": 1540.6962,
-          "low": 1470.451
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     }
