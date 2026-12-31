@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:40:27Z",
+  "generated_at": "2026-12-31T16:45:24Z",
   "categories": [
     {
       "name": "Indices",
@@ -7,24 +7,24 @@
         {
           "symbol": "^GSPC",
           "label": "S&P 500",
-          "price": 7244.04,
-          "change_pct": -1.1921251773834456,
+          "price": 7243.49,
+          "change_pct": -1.1996271143071038,
           "high": 7322.6,
           "low": 7238.53
         },
         {
           "symbol": "^DJI",
           "label": "Dow Jones",
-          "price": 49416.13,
-          "change_pct": -1.0935833687179417,
+          "price": 49404.0,
+          "change_pct": -1.117861571679954,
           "high": 49843.87,
           "low": 49383.84
         },
         {
           "symbol": "^IXIC",
           "label": "Nasdaq",
-          "price": 24371.432,
-          "change_pct": -1.4492151902893018,
+          "price": 24370.627,
+          "change_pct": -1.4524703696227053,
           "high": 24704.324,
           "low": 24351.209
         },
@@ -47,9 +47,9 @@
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 18.66,
-          "change_pct": 10.939359920095471,
-          "high": 18.69,
+          "price": 18.93,
+          "change_pct": 12.544591816045406,
+          "high": 18.97,
           "low": 17.36
         }
       ]
@@ -155,8 +155,8 @@
         {
           "symbol": "KC=F",
           "label": "Coffee | Café",
-          "price": 281.75,
-          "change_pct": -0.7048458149779736,
+          "price": 281.7,
+          "change_pct": -0.722466960352427,
           "high": 284.85,
           "low": 281.0
         },
@@ -171,16 +171,16 @@
         {
           "symbol": "CT=F",
           "label": "Cotton | Algodão",
-          "price": 84.26,
-          "change_pct": -0.2958254998354623,
-          "high": 87.0,
-          "low": 84.21
+          "price": null,
+          "change_pct": null,
+          "high": null,
+          "low": null
         },
         {
           "symbol": "SB=F",
           "label": "Sugar | Açúcar",
-          "price": 17.1,
-          "change_pct": 0.766061826197044,
+          "price": 17.08,
+          "change_pct": 0.64820678312545,
           "high": 17.23,
           "low": 16.85
         }
@@ -192,8 +192,8 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 107.308,
-          "change_pct": 0.2878504672897261,
+          "price": 107.304,
+          "change_pct": 0.2841121495327122,
           "high": 107.323,
           "low": 106.71
         },
@@ -208,42 +208,42 @@
         {
           "symbol": "EURUSD=X",
           "label": "EUR/USD",
-          "price": 1.056,
-          "change_pct": -0.6515134814683177,
+          "price": 1.0553,
+          "change_pct": -0.7173694857893276,
           "high": 1.0612,
-          "low": 1.056
+          "low": 1.0553
         },
         {
           "symbol": "GBP=X",
           "label": "USD/GBP",
-          "price": 0.7883,
-          "change_pct": 0.3692420048076833,
+          "price": 0.7888,
+          "change_pct": 0.43290383533210075,
           "high": 0.7897,
           "low": 0.7857
         },
         {
           "symbol": "JPY=X",
           "label": "USD/JPY",
-          "price": 162.874,
-          "change_pct": 0.08480457598668108,
-          "high": 162.887,
+          "price": 162.87,
+          "change_pct": 0.0823466071377364,
+          "high": 162.89,
           "low": 162.211
         },
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 49172.63,
-          "change_pct": -1.5330409928521085,
+          "price": 49081.56,
+          "change_pct": -1.7154063850790633,
           "high": 51566.57,
-          "low": 49188.3
+          "low": 49157.77
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1583.66,
-          "change_pct": -0.6833801208181162,
+          "price": 1584.0,
+          "change_pct": -0.662057582672988,
           "high": 1654.233,
-          "low": 1584.5217
+          "low": 1585.2921
         }
       ]
     }
