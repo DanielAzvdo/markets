@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:40:26Z",
+  "generated_at": "2026-12-31T20:46:31Z",
   "categories": [
     {
       "name": "Indices",
@@ -7,48 +7,33 @@
         {
           "symbol": "^GSPC",
           "label": "S&P 500",
-          "price": 7264.18,
-          "change_pct": -0.9174178871244838,
-          "high": 7322.6,
-          "low": 7217.92
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^DJI",
           "label": "Dow Jones",
-          "price": 49517.61,
-          "change_pct": -0.8904710821074194,
-          "high": 49843.87,
-          "low": 49236.86
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^IXIC",
           "label": "Nasdaq",
-          "price": 24483.02,
-          "change_pct": -0.9979866791642283,
-          "high": 24704.324,
-          "low": 24283.197
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^BVSP",
           "label": "Ibovespa",
-          "price": 168104.05,
-          "change_pct": -0.07189775598157923,
-          "high": 168942.27,
-          "low": 167790.22
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "IFIX.SA",
           "label": "IFIX",
-          "price": 3625.52,
-          "change_pct": -0.3707052192766779,
-          "high": 3644.36,
-          "low": 3595.27
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 17.91,
-          "change_pct": 6.480382431345655,
+          "price": 17.97,
+          "change_pct": 6.837100630445632,
           "high": 19.47,
           "low": 17.36
         }
@@ -60,26 +45,17 @@
         {
           "symbol": "CL=F",
           "label": "WTI | Petróleo",
-          "price": 80.7,
-          "change_pct": 1.0138941043935439,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "BZ=F",
           "label": "Brent | Petróleo",
-          "price": 90.16,
-          "change_pct": 0.011092623405425297,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "NG=F",
           "label": "Nat Gas | Gás Natural",
-          "price": 2.696,
-          "change_pct": -9.742216270505521,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         }
       ]
     },
@@ -89,18 +65,12 @@
         {
           "symbol": "GC=F",
           "label": "Gold | Ouro",
-          "price": 3587.8,
-          "change_pct": -0.42463434264937766,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "SI=F",
           "label": "Silver | Prata",
-          "price": 42.665,
-          "change_pct": 2.676100401896378,
-          "high": null,
-          "low": null
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "symbol": "PL=F",
@@ -192,8 +162,8 @@
         {
           "symbol": "DX-Y.NYB",
           "label": "DXY",
-          "price": 107.469,
-          "change_pct": 0.4383177570093402,
+          "price": 107.465,
+          "change_pct": 0.43457943925233966,
           "high": 107.477,
           "low": 106.71
         },
@@ -232,16 +202,16 @@
         {
           "symbol": "BTC-USD",
           "label": "Bitcoin | BTC/USD",
-          "price": 49227.31,
-          "change_pct": -1.4235456634684478,
+          "price": 49159.25,
+          "change_pct": -1.5598341074671978,
           "high": 51566.57,
           "low": 49022.457
         },
         {
           "symbol": "ETH-USD",
           "label": "Ethereum | ETH/USD",
-          "price": 1585.74,
-          "change_pct": -0.5529363580478934,
+          "price": 1583.66,
+          "change_pct": -0.6833801208181162,
           "high": 1654.233,
           "low": 1578.6129
         }
